@@ -1,1 +1,1 @@
-Diagrama de Classes Expandido
+![](https://raw.githubusercontent.com/juliobacoli/Sistema-de-Judocas/master/documentos/DiagramasJude/Diagrama%20de%20Classes%20Expandido.png)
