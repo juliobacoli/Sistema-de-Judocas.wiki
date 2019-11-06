@@ -1,0 +1,3 @@
+**- Trata o comportamento de todo do sistema ou produto definido pelo escopo de um projeto ou programa de desenvolvimento. Envolve os requisitos funcionais e não-funcionais.**
+
+**- Os testes de sistema podem ser baseados em especificação de riscos e/ou de requisitos, processos de negócios, casos de uso, dentre outras descrições de alto nível do comportamento, interações e recursos do sistema.**
